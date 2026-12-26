@@ -53,8 +53,20 @@ test('Regression: mixed slabs, odd paise and capped discounts match checkout', (
 test('Invoice renders both halves of odd-paise GST and still warns on a real ledger difference', () => {
   const order = { id: 4, items: [item('1006', 100.2)], date: '15/03/2022', total: 105.21 };
   const html = invoice.render(order);
-  assert.match(html, /CGST.*₹2\.51/);
-  assert.match(html, /SGST.*₹2\.50/);
+  assert.match(html, /CGST ₹2\.51 \+ SGST ₹2\.50/);
+  assert.match(html, /Total GST.*₹5\.01/);
   assert.doesNotMatch(html, /Accountant Reconciliation Notice/);
   assert.match(invoice.render({ ...order, total: 105.22 }), /Accountant Reconciliation Notice/);
+});
+
+test('Explicit GST overrides and the fallback rate follow checkout', () => {
+  const items = [
+    { ...item('1006', 100), gstRate: 12 },
+    { ...item('0405', 100), gstRate: 0.05 },
+    { ...item('0902', 100), gstRate: 0 },
+    item('9999', 100)
+  ];
+  const figures = invoice.computeInvoiceFigures({ items, coupon: 'SAVE10' });
+  assert.deepEqual(figures.rows.map(row => row.gstPercent), [12, 5, 0, 18]);
+  assert.deepEqual(summary(figures), [400, 0, 35, 435]);
 });
