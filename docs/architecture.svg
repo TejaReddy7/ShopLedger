@@ -21,41 +21,41 @@
   <rect x="796" y="30" width="12" height="12" rx="3" class="card credit"/><text x="816" y="42">2   History &amp; Khata</text>
   <rect x="966" y="30" width="12" height="12" rx="3" class="card units"/><text x="986" y="42">3   Stock &amp; cancellation</text>
   <g transform="translate(32 75)">
-    <rect width="252" height="85" rx="9" class="card "/>
+    <rect width="252" height="85" rx="9" class="card"/>
     <text x="14" y="25" class="name">public/  ·  Browser</text>
     <text x="14" y="47">index.html  ·  css/style.css</text>
     <text x="14" y="65">js/app.js  ·  cart and payment</text>
   </g>
   <g transform="translate(334 75)">
-    <rect width="265" height="85" rx="9" class="card "/>
+    <rect width="265" height="85" rx="9" class="card"/>
     <text x="14" y="25" class="name">server.js  ·  Express</text>
     <text x="14" y="47">JSON requests and static files</text>
     <text x="14" y="65">GET /orders/:id/invoice</text>
   </g>
   <g transform="translate(644 75)">
-    <rect width="240" height="85" rx="9" class="card "/>
+    <rect width="240" height="85" rx="9" class="card"/>
     <text x="14" y="25" class="name">config.js</text>
     <text x="14" y="47">Shop details and server port</text>
     <text x="14" y="65">HSN rates, coupons, stock</text>
   </g>
   <g transform="translate(930 75)">
-    <rect width="238" height="85" rx="9" class="card "/>
+    <rect width="238" height="85" rx="9" class="card"/>
     <text x="14" y="25" class="name">data/db.json</text>
     <text x="14" y="47">Products, orders, customers,</text>
     <text x="14" y="65">settlements, audit log and IDs</text>
   </g>
   <path d="M284 117H332" class="arrow"/><path d="M644 117H601" class="arrow"/>
   <path d="M466 160V202" class="arrow"/><text x="482" y="186">/api</text>
-  <path d="M1061 160V182H1182V504H1170" class="arrow"/>
-  <path d="M1168 488H1175V189H1046V162" class="arrow"/>
+  <path d="M1061 160V182H1182V470H1170" class="arrow"/>
+  <path d="M1168 446H1175V189H1046V162" class="arrow"/>
   <text x="32" y="190" class="label">ROUTES  /  HTTP HANDLERS</text>
   <g transform="translate(32 204)">
-    <rect width="272" height="62" rx="9" class="card "/>
+    <rect width="272" height="62" rx="9" class="card"/>
     <text x="14" y="25" class="name">products.js</text>
     <text x="14" y="47">Catalog and coupons</text>
   </g>
   <g transform="translate(320 204)">
-    <rect width="272" height="62" rx="9" class="card "/>
+    <rect width="272" height="62" rx="9" class="card"/>
     <text x="14" y="25" class="name">orders.js</text>
     <text x="14" y="47">Place, list, inspect and cancel</text>
   </g>
@@ -65,7 +65,7 @@
     <text x="14" y="47">Khata accounts and payments</text>
   </g>
   <g transform="translate(896 204)">
-    <rect width="272" height="62" rx="9" class="card "/>
+    <rect width="272" height="62" rx="9" class="card"/>
     <text x="14" y="25" class="name">reports.js</text>
     <text x="14" y="47">Dashboard, preview and GST audit</text>
   </g>
@@ -97,25 +97,25 @@
     <text x="14" y="65">recordSettlement</text>
   </g>
   <g transform="translate(952 308)">
-    <rect width="216" height="87" rx="9" class="card "/>
+    <rect width="216" height="87" rx="9" class="card"/>
     <text x="14" y="25" class="name">reports.js</text>
     <text x="14" y="47">getDashboardSummary</text>
     <text x="14" y="65">getGstReconciliation</text>
   </g>
   <g transform="translate(32 413)">
-    <rect width="216" height="87" rx="9" class="card "/>
+    <rect width="216" height="87" rx="9" class="card"/>
     <text x="14" y="25" class="name">coupons.js</text>
     <text x="14" y="47">validate</text>
     <text x="14" y="65">calculateDiscount</text>
   </g>
   <g transform="translate(262 413)">
-    <rect width="216" height="87" rx="9" class="card "/>
+    <rect width="216" height="87" rx="9" class="card"/>
     <text x="14" y="25" class="name">pricing.js</text>
     <text x="14" y="47">subtotal, computeTotals</text>
     <text x="14" y="65">Discount before GST</text>
   </g>
   <g transform="translate(492 413)">
-    <rect width="216" height="87" rx="9" class="card "/>
+    <rect width="216" height="87" rx="9" class="card"/>
     <text x="14" y="25" class="name">tax.js</text>
     <text x="14" y="47">getRateForItem</text>
     <text x="14" y="65">splitCgstSgst</text>
@@ -127,7 +127,7 @@
     <text x="14" y="65">render</text>
   </g>
   <g transform="translate(952 413)">
-    <rect width="216" height="87" rx="9" class="card "/>
+    <rect width="216" height="87" rx="9" class="card"/>
     <text x="14" y="25" class="name">store.js</text>
     <text x="14" y="47">read, appendAudit, write</text>
     <text x="14" y="65">Synchronous JSON I/O</text>
