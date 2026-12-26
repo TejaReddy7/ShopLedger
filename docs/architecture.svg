@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">ShopLedger • From the counter to the ledger</title>
+  <desc id="desc">Browser, Express, four API routers and ten library modules. Follow the numbered checkout path and the three labelled workshop fixes.</desc>
+  <defs>
+    <style>
+      text {font: 14px "Segoe UI", sans-serif; fill:#334861}
+      .name {font-size:16px;font-weight:650;fill:#102e48}
+      .label {font-size:13px;font-weight:700;letter-spacing:1.5px;fill:#375876}
+      .card {fill:#fff;stroke:#cbd8e5;stroke-width:1.4}
+      .gst {fill:#faf5ff;stroke:#9665cd}
+      .credit {fill:#edfaf7;stroke:#128273}
+      .units {fill:#fff6e6;stroke:#cc7e19}
+      .arrow {fill:none;stroke:#57738b;stroke-width:1.6;marker-end:url(#end)}
+    </style>
+    <marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#57738b"/></marker>
+  </defs>
+  <rect width="1200" height="800" fill="#f3f7fb"/>
+  <text x="32" y="45" style="font-size:30px;font-weight:bold;fill:#102e48">ShopLedger</text>
+  <text x="232" y="44" style="font-size:19px">From the counter to the ledger</text>
+  <rect x="626" y="30" width="12" height="12" rx="3" class="card gst"/><text x="646" y="42">1   Invoice &amp; GST</text>
+  <rect x="796" y="30" width="12" height="12" rx="3" class="card credit"/><text x="816" y="42">2   History &amp; Khata</text>
+  <rect x="966" y="30" width="12" height="12" rx="3" class="card units"/><text x="986" y="42">3   Stock &amp; cancellation</text>
+  <g transform="translate(32 75)">
+    <rect width="252" height="85" rx="9" class="card "/>
+    <text x="14" y="25" class="name">public/  ·  Browser</text>
+    <text x="14" y="47">index.html  ·  css/style.css</text>
+    <text x="14" y="65">js/app.js  ·  cart and payment</text>
+  </g>
+  <g transform="translate(334 75)">
+    <rect width="265" height="85" rx="9" class="card "/>
+    <text x="14" y="25" class="name">server.js  ·  Express</text>
+    <text x="14" y="47">JSON requests and static files</text>
+    <text x="14" y="65">GET /orders/:id/invoice</text>
+  </g>
+  <g transform="translate(644 75)">
+    <rect width="240" height="85" rx="9" class="card "/>
+    <text x="14" y="25" class="name">config.js</text>
+    <text x="14" y="47">Shop details and server port</text>
+    <text x="14" y="65">HSN rates, coupons, stock</text>
+  </g>
+  <g transform="translate(930 75)">
+    <rect width="238" height="85" rx="9" class="card "/>
+    <text x="14" y="25" class="name">data/db.json</text>
+    <text x="14" y="47">Products, orders, customers,</text>
+    <text x="14" y="65">settlements, audit log and IDs</text>
+  </g>
+  <path d="M284 117H332" class="arrow"/><path d="M644 117H601" class="arrow"/>
+  <path d="M466 160V202" class="arrow"/><text x="482" y="186">/api</text>
+  <path d="M1061 160V182H1182V504H1170" class="arrow"/>
+  <path d="M1168 488H1175V189H1046V162" class="arrow"/>
+  <text x="32" y="190" class="label">ROUTES  /  HTTP HANDLERS</text>
+  <g transform="translate(32 204)">
+    <rect width="272" height="62" rx="9" class="card "/>
+    <text x="14" y="25" class="name">products.js</text>
+    <text x="14" y="47">Catalog and coupons</text>
+  </g>
+  <g transform="translate(320 204)">
+    <rect width="272" height="62" rx="9" class="card "/>
+    <text x="14" y="25" class="name">orders.js</text>
+    <text x="14" y="47">Place, list, inspect and cancel</text>
+  </g>
+  <g transform="translate(608 204)">
+    <rect width="272" height="62" rx="9" class="card credit"/>
+    <text x="14" y="25" class="name">customers.js   ·   2</text>
+    <text x="14" y="47">Khata accounts and payments</text>
+  </g>
+  <g transform="translate(896 204)">
+    <rect width="272" height="62" rx="9" class="card "/>
+    <text x="14" y="25" class="name">reports.js</text>
+    <text x="14" y="47">Dashboard, preview and GST audit</text>
+  </g>
+  <text x="32" y="296" class="label">LIB  /  BUSINESS RULES AND STORAGE</text>
+  <path d="M456 266V306" class="arrow"/>
+  <g transform="translate(32 308)">
+    <rect width="216" height="87" rx="9" class="card units"/>
+    <text x="14" y="25" class="name">inventory.js   ·   3</text>
+    <text x="14" y="47">check, reserve, release</text>
+    <text x="14" y="65">Stock less reserved units</text>
+  </g>
+  <g transform="translate(262 308)">
+    <rect width="216" height="87" rx="9" class="card credit"/>
+    <text x="14" y="25" class="name">orders.js   ·   2 + 3</text>
+    <text x="14" y="47">add and get</text>
+    <text x="14" y="65">2  list</text>
+    <rect x="90" y="52" width="105" height="20" rx="5" class="card units"/><text x="99" y="67">3  cancel</text>
+  </g>
+  <g transform="translate(492 308)">
+    <rect width="216" height="87" rx="9" class="card credit"/>
+    <text x="14" y="25" class="name">dates.js   ·   2</text>
+    <text x="14" y="47">today, normalizeDateKey</text>
+    <text x="14" y="65">getFiscalYear</text>
+  </g>
+  <g transform="translate(722 308)">
+    <rect width="216" height="87" rx="9" class="card credit"/>
+    <text x="14" y="25" class="name">ledger.js   ·   2</text>
+    <text x="14" y="47">chargeOrderToKhata</text>
+    <text x="14" y="65">recordSettlement</text>
+  </g>
+  <g transform="translate(952 308)">
+    <rect width="216" height="87" rx="9" class="card "/>
+    <text x="14" y="25" class="name">reports.js</text>
+    <text x="14" y="47">getDashboardSummary</text>
+    <text x="14" y="65">getGstReconciliation</text>
+  </g>
+  <g transform="translate(32 413)">
+    <rect width="216" height="87" rx="9" class="card "/>
+    <text x="14" y="25" class="name">coupons.js</text>
+    <text x="14" y="47">validate</text>
+    <text x="14" y="65">calculateDiscount</text>
+  </g>
+  <g transform="translate(262 413)">
+    <rect width="216" height="87" rx="9" class="card "/>
+    <text x="14" y="25" class="name">pricing.js</text>
+    <text x="14" y="47">subtotal, computeTotals</text>
+    <text x="14" y="65">Discount before GST</text>
+  </g>
+  <g transform="translate(492 413)">
+    <rect width="216" height="87" rx="9" class="card "/>
+    <text x="14" y="25" class="name">tax.js</text>
+    <text x="14" y="47">getRateForItem</text>
+    <text x="14" y="65">splitCgstSgst</text>
+  </g>
+  <g transform="translate(722 413)">
+    <rect width="216" height="87" rx="9" class="card gst"/>
+    <text x="14" y="25" class="name">invoice.js   ·   1</text>
+    <text x="14" y="47">computeInvoiceFigures</text>
+    <text x="14" y="65">render</text>
+  </g>
+  <g transform="translate(952 413)">
+    <rect width="216" height="87" rx="9" class="card "/>
+    <text x="14" y="25" class="name">store.js</text>
+    <text x="14" y="47">read, appendAudit, write</text>
+    <text x="14" y="65">Synchronous JSON I/O</text>
+  </g>
+  <rect x="32" y="535" width="1136" height="230" rx="15" fill="#122e48"/>
+  <text x="57" y="572" class="label" style="fill:#85e3d2">CHECKOUT  /  POST /api/orders</text>
+  <g transform="translate(60 605)">
+    <circle r="13" fill="#96edda"/><text text-anchor="middle" y="5" class="name">1</text>
+    <text x="23" y="5" class="name" style="fill:white">Send the cart</text>
+    <text x="23" y="27" style="fill:#dbe7f3">app.js sends product IDs, quantities,</text>
+    <text x="23" y="46" style="fill:#dbe7f3">the coupon and payment details.</text>
+  </g>
+  <g transform="translate(426 605)">
+    <circle r="13" fill="#96edda"/><text text-anchor="middle" y="5" class="name">2</text>
+    <text x="23" y="5" class="name" style="fill:white">Check availability</text>
+    <text x="23" y="27" style="fill:#dbe7f3">store.read loads the shop. inventory.find</text>
+    <text x="23" y="46" style="fill:#dbe7f3">and check verify the requested units.</text>
+  </g>
+  <g transform="translate(792 605)">
+    <circle r="13" fill="#96edda"/><text text-anchor="middle" y="5" class="name">3</text>
+    <text x="23" y="5" class="name" style="fill:white">Price each line</text>
+    <text x="23" y="27" style="fill:#dbe7f3">coupons.validate checks the code.</text>
+    <text x="23" y="46" style="fill:#dbe7f3">pricing.computeTotals applies HSN rates.</text>
+  </g>
+  <g transform="translate(60 687)">
+    <circle r="13" fill="#96edda"/><text text-anchor="middle" y="5" class="name">4</text>
+    <text x="23" y="5" class="name" style="fill:white">Check credit if needed</text>
+    <text x="23" y="27" style="fill:#dbe7f3">ledger.chargeOrderToKhata verifies the</text>
+    <text x="23" y="46" style="fill:#dbe7f3">credit limit and updates the account.</text>
+  </g>
+  <g transform="translate(426 687)">
+    <circle r="13" fill="#96edda"/><text text-anchor="middle" y="5" class="name">5</text>
+    <text x="23" y="5" class="name" style="fill:white">Record the sale</text>
+    <text x="23" y="27" style="fill:#dbe7f3">inventory.reserve deducts stock.</text>
+    <text x="23" y="46" style="fill:#dbe7f3">orders.add assigns an ID and date.</text>
+  </g>
+  <g transform="translate(792 687)">
+    <circle r="13" fill="#96edda"/><text text-anchor="middle" y="5" class="name">6</text>
+    <text x="23" y="5" class="name" style="fill:white">Save and respond</text>
+    <text x="23" y="27" style="fill:#dbe7f3">store.appendAudit records the event.</text>
+    <text x="23" y="46" style="fill:#dbe7f3">store.write saves the shop. Return 201.</text>
+  </g>
+</svg>
